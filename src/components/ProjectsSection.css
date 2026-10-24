@@ -1,0 +1,136 @@
+.projects-section {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto 96px;
+  color: #191a23;
+}
+.project-toolbar, .project-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 24px;
+}
+.project-toolbar {
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+.project-filters {
+  display: flex; gap: 8px;
+}
+.project-filters button {
+  padding: 8px 16px;
+  border: 1px solid #191a23;
+  border-radius: 24px;
+  font-size: 13px;
+}
+.project-filters button[aria-pressed="true"] {
+  background: #191a23; color: white;
+}
+.project-track {
+  position: relative;
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 24px;
+  padding: 4px 24px 16px;
+  scrollbar-width: thin;
+  scrollbar-color: #191a23 #eee;
+}
+/* Trailing space lets the last card snap to the same starting position. */
+.project-track::after {
+  content: ''; flex: 0 0 max(0px, calc(100% - 664px));
+}
+.project-track-vertical {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  overflow: visible;
+  scroll-snap-type: none;
+}
+.project-track-vertical::after {
+  display: none;
+}
+.project-navigation {
+  justify-content: center; margin-top: 20px;
+}
+.project-arrow {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #191a23;
+  border-radius: 50%;
+}
+.project-arrow:disabled {
+  opacity: .3; cursor: default;
+}
+.project-dots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px;
+}
+.project-dots button {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 32px;
+}
+.project-dots button::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #d5d5d5;
+}
+.project-dots button[aria-current]::after {
+  background: #191a23; box-shadow: 0 0 0 3px #b9ff66;
+}
+.projects-section button:focus-visible, .project-track:focus-visible, .project-external:focus-visible {
+  outline: 3px solid #6b9e2e; outline-offset: 3px;
+}
+@media (hover: hover) {
+  .project-filters button:hover, .project-arrow:not(:disabled):hover {
+    background: #b9ff66; color: #191a23;
+  }
+}
+@media (min-width: 1024px) {
+  .project-toolbar {
+    padding-inline: 100px;
+  }
+  .project-track {
+    padding-inline: 100px; scroll-padding-inline: 100px;
+  }
+}
+@media (max-width: 640px) {
+  .project-toolbar {
+    padding-inline: 16px;
+  }
+  .project-track {
+    padding-inline: 16px; scroll-padding-inline: 16px;
+  }
+  .project-track::after {
+    display: none;
+  }
+  .project-dots {
+    gap: 0;
+  }
+  .project-dots button {
+    width: 16px;
+  }
+  .project-navigation {
+    gap: 8px; padding-inline: 16px;
+  }
+}
+@media (max-width: 1199px) {
+  .project-track-vertical {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .projects-section.scroll-animate {
+    opacity: 1; transform: none; transition: none;
+  }
+}

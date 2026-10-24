@@ -1,0 +1,28 @@
+.project-view-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.project-view-toggle button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border: 1px solid #191a23;
+  border-radius: 8px;
+  color: #555;
+  font-size: 12px;
+}
+.project-view-toggle button[aria-pressed="true"] {
+  background: #b9ff66;
+  color: #191a23;
+}
+@media (max-width: 640px) {
+  .project-view-toggle {
+    width: 100%;
+  }
+  .project-view-toggle button {
+    flex: 1;
+  }
+}
