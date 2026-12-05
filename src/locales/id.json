@@ -419,6 +419,7 @@
     "rights": "Semua hak dilindungi."
   },
   "projectUI": {
+    "carousel": "karusel",
     "horizontalView": "Tampilan horizontal",
     "verticalView": "Tampilan vertikal",
     "layout": "Tampilan proyek",

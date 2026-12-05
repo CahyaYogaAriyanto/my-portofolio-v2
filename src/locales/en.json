@@ -419,6 +419,7 @@
     "rights": "All rights reserved."
   },
   "projectUI": {
+    "carousel": "carousel",
     "horizontalView": "Horizontal view",
     "verticalView": "Vertical view",
     "layout": "Project layout",
