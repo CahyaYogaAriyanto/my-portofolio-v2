@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import { Document, Page, pdfjs } from 'react-pdf';
 import 'react-pdf/dist/Page/AnnotationLayer.css';
 import 'react-pdf/dist/Page/TextLayer.css';
-import { useLang } from '../../context/LanguageContext';
+import { useTranslation } from '../../hooks/useTranslation';
 import cvFile from '../../assets/CV terbaru 2.pdf';
 
 // Point pdfjs worker to the bundled worker from pdfjs-dist
@@ -29,7 +29,7 @@ const DownloadIcon = () => (
 
 const CVPage: React.FC = () => {
   const navigate = useNavigate();
-  const { t } = useLang();
+  const { t } = useTranslation();
   const cv = t.cv;
 
   const [numPages, setNumPages] = useState<number>(0);
@@ -66,7 +66,7 @@ const CVPage: React.FC = () => {
           >
             <ArrowLeftIcon />
             <span className="hidden sm:inline">{cv.backBtn}</span>
-            <span className="sm:hidden">Back</span>
+            <span className="sm:hidden">{cv.backShort}</span>
           </button>
 
           <div className="flex items-center gap-1">
@@ -82,7 +82,7 @@ const CVPage: React.FC = () => {
             >
               <DownloadIcon />
               <span className="hidden sm:inline">{cv.downloadBtn}</span>
-              <span className="sm:hidden">PDF</span>
+              <span className="sm:hidden">{cv.pdfLabel}</span>
             </button>
           </div>
         </div>
@@ -109,8 +109,8 @@ const CVPage: React.FC = () => {
             }
             error={
               <div className="flex flex-col items-center justify-center py-24 gap-4 text-center">
-                <p className="text-[#0F172A] font-semibold">Gagal memuat PDF</p>
-                <p className="text-[#64748B] text-sm">Silakan unduh file untuk melihat CV.</p>
+                <p className="text-[#0F172A] font-semibold">{cv.loadError}</p>
+                <p className="text-[#64748B] text-sm">{cv.loadErrorHint}</p>
                 <button
                   onClick={handleDownload}
                   className="flex items-center gap-2 bg-[#191A23] text-white rounded-full px-5 py-2 text-sm cursor-pointer hover:bg-[#2d2f3a] transition-colors"

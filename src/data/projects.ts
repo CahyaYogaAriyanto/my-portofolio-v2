@@ -15,7 +15,7 @@ export type ProjectType = 'website' | 'mobile';
 
 export interface Project {
   title: string;
-  description: string;
+
   tech: string[];
   imageSrc: string;
   type: ProjectType;
@@ -27,7 +27,6 @@ export interface Project {
 export const projects: Project[] = [
   {
     title: 'Pig Friends',
-    description: 'Website sistem pakar untuk diagnosa penyakit babi. Menampilkan panduan, galeri, dan forum diskusi interaktif dengan pakar.',
     tech: ['React', 'Tailwind CSS', 'Flask','Fuzzy Mamdani'],
     imageSrc: pigFriends,
     type: 'website',
@@ -36,7 +35,6 @@ export const projects: Project[] = [
   },
   {
     title: 'Plagbleg',
-    description: 'Platform deteksi & pelaporan plagiarisme teks dengan antarmuka bersih dan intuitif.',
     tech: ['React', 'flask', 'Express'],
     imageSrc: plagbleg,
     type: 'website',
@@ -45,7 +43,6 @@ export const projects: Project[] = [
   },
   {
     title: 'BeeCook',
-    description: 'Platform resep masakan dan kelas memasak online dengan fitur komunitas chef dan video tutorial interaktif.',
     tech: ['React', 'Firebase', 'Tailwind CSS'],
     imageSrc: beeCook,
     type: 'website',
@@ -54,7 +51,6 @@ export const projects: Project[] = [
   },
   {
     title: 'Trihanggo',
-    description: 'Website sistem informasi desa Trihanggo untuk layanan administrasi dan informasi publik warga.',
     tech: ['Laravel', 'MySQL', 'Bootstrap'],
     imageSrc: trihanggo,
     type: 'website',
@@ -63,7 +59,6 @@ export const projects: Project[] = [
   },
   {
     title: 'Klinik Hewan Dashboard',
-    description: 'Sistem manajemen pelayanan klinik hewan berbasis web dengan fitur administrasi lengkap, rekam medis, dan jadwal appointment.',
     tech: ['Vue Js', 'Node.js', 'MySQL'],
     imageSrc: klinikHewan,
     type: 'website',
@@ -72,7 +67,6 @@ export const projects: Project[] = [
   },
   {
     title: 'Klinik Kecantikan Dashboard',
-    description: 'Platform manajemen pelayanan klinik kecantikan dengan sistem booking, manajemen pelanggan, dan laporan treatment.',
     tech: ['React Js', 'Tailwind CSS', 'PostgreSQL'],
     imageSrc: klinikKecantikan,
     type: 'website',
@@ -81,7 +75,6 @@ export const projects: Project[] = [
   },
   {
     title: 'Triloka',
-    description: 'Aplikasi mobile deteksi mood untuk auto play musik sesuai dengan kondisi mood',
     tech: ['Flutter', 'Dart', 'Firebase','Deep Learning'],
     imageSrc: trilokasMobile,
     type: 'mobile',
@@ -90,7 +83,6 @@ export const projects: Project[] = [
   },
   {
     title: 'Kenzy Toys',
-    description: 'Aplikasi mobile manajemen toko mainan dengan fitur inventori, penjualan, dan laporan stok real-time.',
     tech: ['Flutter', 'Dart', 'Firebase'],
     imageSrc: kenzyToys,
     type: 'mobile',
@@ -99,7 +91,6 @@ export const projects: Project[] = [
   },
   {
     title: 'Klinik Gigi',
-    description: 'Aplikasi mobile manajemen pelayanan klinik gigi dengan sistem reservasi pasien, rekam medis, dan reminder appointment.',
     tech: ['Flutter', 'Firebase','Flask'],
     imageSrc: klinikGigi,
     type: 'mobile',
@@ -108,7 +99,6 @@ export const projects: Project[] = [
   },
   {
     title: 'Deteksi Angka',
-    description: 'Website deteksi angka menggunakan KNN',
     tech: ['Flask', 'Tailwind CSS','KNN'],
     imageSrc: picture1,
     type: 'website',
@@ -117,7 +107,6 @@ export const projects: Project[] = [
   },
   {
     title: 'Sayur Mart',
-    description: 'Platform e-commerce sayur segar dengan sistem pemesanan online yang mudah digunakan.',
     tech: ['React Js', 'Supabase'],
     imageSrc: sayurMart,
     type: 'website',
@@ -126,7 +115,6 @@ export const projects: Project[] = [
   },
   {
     title: 'PMB SMA',
-    description: 'Aplikasi mobile penerimaan murid baru SMA dengan alur pendaftaran digital yang efisien dan mudah diakses.',
     tech: ['Flutter', 'Dart', 'Firebase'],
     imageSrc: pmbsma,
     type: 'mobile',

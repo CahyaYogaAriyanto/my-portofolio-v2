@@ -1,6 +1,6 @@
 import { useId } from 'react';
 import { Plus } from 'lucide-react';
-import { useLang } from '../context/LanguageContext';
+import { useTranslation } from '../hooks/useTranslation';
 
 interface Role {
   name: string;
@@ -24,7 +24,7 @@ export default function ExperienceCard({
   number, title, company, location, period, responsibilities, roles,
   isExpanded, onToggle, bgColor = 'bg-[#F3F3F3]',
 }: ExperienceCardProps) {
-  const { t } = useLang();
+  const { t } = useTranslation();
   const id = useId();
   const sections = roles ?? [{ name: t.experience.responsibilitiesLabel, responsibilities: responsibilities ?? [] }];
 

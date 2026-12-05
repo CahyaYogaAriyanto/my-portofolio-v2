@@ -2,16 +2,16 @@ import React, { useState, useEffect, useRef } from 'react';
 import SectionTitle from './SectionTitle';
 import ProcessStep from './ProcessStep';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
-import { useLang } from '../context/LanguageContext';
+import { useTranslation } from '../hooks/useTranslation';
 
 const WorkingProcessSection: React.FC = () => {
   const [expandedIndex, setExpandedIndex] = useState<number | null>(null);
   const [visibleItems, setVisibleItems] = useState<Set<number>>(new Set());
   const { ref, isVisible } = useScrollAnimation();
-  const { t } = useLang();
+  const { t } = useTranslation();
   const itemRefs = useRef<(HTMLDivElement | null)[]>([]);
   const isManualToggle = useRef<boolean>(false);
-  const timeoutRef = useRef<NodeJS.Timeout>();
+  const timeoutRef = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
   const handleToggle = (index: number) => {
     // Manual toggle: close if same card clicked, otherwise open the clicked card
@@ -101,7 +101,7 @@ const WorkingProcessSection: React.FC = () => {
               <ProcessStep
                 number={experience.number}
                 title={experience.title}
-                description={experience.description}
+                description={(experience.responsibilities ?? experience.roles?.flatMap((role) => role.responsibilities) ?? []).join(' ')}
                 isExpanded={expandedIndex === index}
                 onToggle={() => handleToggle(index)}
               />

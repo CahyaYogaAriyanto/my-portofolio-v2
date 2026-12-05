@@ -1,7 +1,7 @@
 import { useLocation, useNavigate } from 'react-router-dom';
 import { Home, Boxes, FileText, Layers } from 'lucide-react';
 import myPhoto from '../assets/logo-hero.png';
-import { useLang } from '../context/LanguageContext';
+import { useTranslation } from '../hooks/useTranslation';
 
 // ── Icons ─────────────────────────────────────────────────────────────────────
 const GithubIcon = ({ className = 'w-6 h-6' }: { className?: string }) => (
@@ -14,7 +14,7 @@ const GithubIcon = ({ className = 'w-6 h-6' }: { className?: string }) => (
 const BottomDock = () => {
   const navigate = useNavigate();
   const location = useLocation();
-  const { t, toggleLang } = useLang();
+  const { t, toggleLang } = useTranslation();
 
   const isHome = location.pathname === '/' || location.pathname === '/Home';
   const isSkills = location.pathname === '/skills';
@@ -24,7 +24,7 @@ const BottomDock = () => {
   return (
     <div className="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 print:hidden">
       <nav
-        aria-label="Quick navigation"
+        aria-label={t.nav.quickNavigation}
         className="flex items-center gap-2 rounded-3xl bg-black/75 px-4 py-3 backdrop-blur-xl shadow-lg"
       >
         {/* Home */}
@@ -40,8 +40,8 @@ const BottomDock = () => {
         {/* Projects */}
         <DockButton
           active={isProjects}
-          aria-label="Projects"
-          title="Projects"
+          aria-label={t.nav.projects}
+          title={t.nav.projects}
           onClick={() => navigate('/projects')}
         >
           <Layers size={18} />
@@ -60,7 +60,7 @@ const BottomDock = () => {
         {/* Avatar */}
         <img
           src={myPhoto}
-          alt="Cahya Yoga Ariyanto"
+          alt={t.hero.name}
           className="w-11 h-11 rounded-full object-cover object-top border-2 border-cyan-400 mx-1"
           style={{ filter: 'grayscale(20%)' }}
         />
@@ -83,8 +83,8 @@ const BottomDock = () => {
 
         {/* Language toggle — shows current opposite lang as label */}
         <DockButton
-          aria-label="Switch language"
-          title="Switch language"
+          aria-label={t.nav.switchLanguage}
+          title={t.nav.switchLanguage}
           onClick={toggleLang}
         >
           <span className="text-xs font-bold tracking-wide">{t.nav.switchLang}</span>

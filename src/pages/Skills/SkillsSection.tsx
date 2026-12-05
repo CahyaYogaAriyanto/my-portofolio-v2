@@ -1,6 +1,6 @@
 import React from 'react';
 import { useScrollAnimation } from '../../hooks/useScrollAnimation';
-import { useLang } from '../../context/LanguageContext';
+import { useTranslation } from '../../hooks/useTranslation';
 
 import htmlIcon from '../../assets/icon/html5.svg';
 import cssIcon from '../../assets/icon/css-3-seeklogo.svg';
@@ -116,7 +116,7 @@ const SkillCard: React.FC<SkillCardProps> = ({
 /* ── Main Section ─────────────────────────────────────────────────────────── */
 const SkillsSection: React.FC = () => {
   const { ref, isVisible } = useScrollAnimation();
-  const { t } = useLang();
+  const { t } = useTranslation();
 
   return (
     <section
@@ -134,8 +134,8 @@ const SkillsSection: React.FC = () => {
             {/* Front-End - Featured wide (6 items) */}
             <div className="md:col-span-2">
               <SkillCard 
-                title="Front-End Development" 
-                description="Building engaging and user-friendly web interfaces using modern frameworks and cutting-edge technologies." 
+                title={t.skills.cards.frontend.title} 
+                description={t.skills.cards.frontend.description} 
                 accent="lime"
               >
                 <SkillIcon label="HTML5" />
@@ -149,8 +149,8 @@ const SkillsSection: React.FC = () => {
             
             {/* Programming Languages (4 items) */}
             <SkillCard 
-              title="Programming Languages" 
-              description="Proficient in multiple languages for problem-solving, algorithms, and building efficient solutions." 
+              title={t.skills.cards.languages.title} 
+              description={t.skills.cards.languages.description} 
               accent="dark"
             >
               <SkillIcon label="Python" />
@@ -162,8 +162,8 @@ const SkillsSection: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
             {/* Styling & Design (5 items) */}
             <SkillCard 
-              title="Styling & Design" 
-              description="Crafting visually appealing and responsive designs with advanced styling tools and frameworks." 
+              title={t.skills.cards.design.title} 
+              description={t.skills.cards.design.description} 
               accent="light"
             >
               <SkillIcon label="CSS3" />
@@ -173,8 +173,8 @@ const SkillsSection: React.FC = () => {
 
             {/* Database Management (4 items) */}
             <SkillCard 
-              title="Database Management" 
-              description="Designing and managing databases to ensure secure and efficient data storage and retrieval." 
+              title={t.skills.cards.database.title} 
+              description={t.skills.cards.database.description} 
               accent="lime"
             >
               <SkillIcon label="MySQL" />
@@ -184,8 +184,8 @@ const SkillsSection: React.FC = () => {
 
             {/* Back-End Development (4 items) */}
             <SkillCard 
-              title="Back-End Development" 
-              description="Developing robust server-side logic and APIs to power dynamic and scalable web applications." 
+              title={t.skills.cards.backend.title} 
+              description={t.skills.cards.backend.description} 
               accent="dark"
             >
               <SkillIcon label="Node.js" />
@@ -200,8 +200,8 @@ const SkillsSection: React.FC = () => {
             {/* Version Control - Wide */}
             <div className="md:col-span-3">
               <SkillCard 
-                title="Version Control & Collaboration" 
-                description="Effectively managing code and collaborating on projects using Git platforms." 
+                title={t.skills.cards.collaboration.title} 
+                description={t.skills.cards.collaboration.description} 
                 accent="dark"
               >
                 <SkillIcon label="GitHub" />
@@ -215,22 +215,22 @@ const SkillsSection: React.FC = () => {
             {/* Core CS Concepts - Wide (5 tags) */}
             <div className="md:col-span-2">
               <SkillCard 
-                title="Core CS Concepts" 
-                description="Strong foundation in computer science principles including system design and efficient computing techniques." 
+                title={t.skills.cards.computerScience.title} 
+                description={t.skills.cards.computerScience.description} 
                 accent="light"
               >
-                <Tag label="Operating Systems" />
-                <Tag label="Computer Networks" />
-                <Tag label="OOP" />
-                <Tag label="DSA" />
-                <Tag label="System Design" />
+                <Tag label={t.skills.tags.operatingSystems} />
+                <Tag label={t.skills.tags.networks} />
+                <Tag label={t.skills.tags.oop} />
+                <Tag label={t.skills.tags.dsa} />
+                <Tag label={t.skills.tags.systemDesign} />
               </SkillCard>
             </div>
 
             {/* UI/UX Design */}
             <SkillCard 
-              title="UI/UX Design" 
-              description="Designing user-centric interfaces that are intuitive, visually appealing, and easy to navigate." 
+              title={t.skills.cards.uiux.title} 
+              description={t.skills.cards.uiux.description} 
               accent="lime"
             >
               <SkillIcon label="Figma" />
@@ -241,8 +241,8 @@ const SkillsSection: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
             {/* Mobile App Development */}
             <SkillCard 
-              title="Mobile App Development" 
-              description="Creating cross-platform mobile apps with sleek designs and robust functionality." 
+              title={t.skills.cards.mobile.title} 
+              description={t.skills.cards.mobile.description} 
               accent="dark"
             >
               <SkillIcon label="React Native" />
@@ -253,14 +253,14 @@ const SkillsSection: React.FC = () => {
 
             {/* Personal Development (4 tags) */}
             <SkillCard 
-              title="Personal Development" 
-              description="Committed to continuous learning and personal growth to excel professionally." 
+              title={t.skills.cards.personal.title} 
+              description={t.skills.cards.personal.description} 
               accent="light"
             >
-              <Tag label="Time Management" />
-              <Tag label="Problem Solving" />
-              <Tag label="Communication" />
-              <Tag label="Leadership" />
+              <Tag label={t.skills.tags.timeManagement} />
+              <Tag label={t.skills.tags.problemSolving} />
+              <Tag label={t.skills.tags.communication} />
+              <Tag label={t.skills.tags.leadership} />
             </SkillCard>
           </div>
 

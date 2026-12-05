@@ -2,11 +2,11 @@ import React from 'react';
 import SectionTitle from './SectionTitle';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 import { GitHubCalendar } from 'react-github-calendar';
-import { useLang } from '../context/LanguageContext';
+import { useTranslation } from '../hooks/useTranslation';
 
 const CaseStudiesSection: React.FC = () => {
   const { ref, isVisible } = useScrollAnimation();
-  const { t } = useLang();
+  const { t } = useTranslation();
 
   return (
     <div ref={ref} className={`w-full max-w-[1440px] scroll-animate ${isVisible ? 'visible' : ''}`}>

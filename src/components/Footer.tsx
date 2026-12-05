@@ -1,11 +1,11 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import logoSaya from '../assets/logo-saya.png';
-import { useLang } from '../context/LanguageContext';
+import { useTranslation } from '../hooks/useTranslation';
 
 const Footer: React.FC = () => {
   const navigate = useNavigate();
-  const { t } = useLang();
+  const { t } = useTranslation();
   const year = new Date().getFullYear();
 
   return (
@@ -67,14 +67,14 @@ const Footer: React.FC = () => {
 
           {/* links */}
           <div>
-            <h3 className="text-lg font-semibold mb-4 text-[#B9FF66]">Quick Links</h3>
+            <h3 className="text-lg font-semibold mb-4 text-[#B9FF66]">{t.footer.quickLinks}</h3>
             <ul className="space-y-2">
               <li>
                 <button
                   onClick={() => navigate('/')}
                   className="text-white/60 hover:text-white transition-colors duration-200 cursor-pointer text-left"
                 >
-                  Home
+                  {t.nav.home}
                 </button>
               </li>
               <li>
@@ -82,7 +82,7 @@ const Footer: React.FC = () => {
                   onClick={() => navigate('/skills')}
                   className="text-white/60 hover:text-white transition-colors duration-200 cursor-pointer text-left"
                 >
-                  Skills
+                  {t.nav.skills}
                 </button>
               </li>
               <li>
@@ -90,7 +90,7 @@ const Footer: React.FC = () => {
                   onClick={() => navigate('/projects')}
                   className="text-white/60 hover:text-white transition-colors duration-200 cursor-pointer text-left"
                 >
-                  Projects
+                  {t.nav.projects}
                 </button>
               </li>
               <li>
@@ -98,7 +98,7 @@ const Footer: React.FC = () => {
                   onClick={() => navigate('/cv')}
                   className="text-white/60 hover:text-white transition-colors duration-200 cursor-pointer text-left"
                 >
-                  Resume
+                  {t.nav.resume}
                 </button>
               </li>
             </ul>
@@ -106,7 +106,7 @@ const Footer: React.FC = () => {
 
           {/* contact info */}
           <div>
-            <h3 className="text-lg font-semibold mb-4 text-[#B9FF66]">Contact</h3>
+            <h3 className="text-lg font-semibold mb-4 text-[#B9FF66]">{t.nav.contact}</h3>
             <ul className="space-y-3">
               <li className="flex items-start gap-2">
                 <svg viewBox="0 0 24 24" className="w-5 h-5 mt-0.5 shrink-0 text-[#B9FF66]" fill="none" stroke="currentColor" strokeWidth="2">
@@ -117,7 +117,7 @@ const Footer: React.FC = () => {
                   href="mailto:cahyayoga10@gmail.com"
                   className="text-white/60 hover:text-white transition-colors duration-200 text-sm"
                 >
-                  cahyayoga10@gmail.com
+                  {t.footer.email}
                 </a>
               </li>
               <li className="flex items-start gap-2">
@@ -126,7 +126,7 @@ const Footer: React.FC = () => {
                   <circle cx="12" cy="10" r="3" />
                 </svg>
                 <span className="text-white/60 text-sm">
-                  Sleman, Indonesia
+                  {t.footer.location}
                 </span>
               </li>
             </ul>
@@ -137,10 +137,10 @@ const Footer: React.FC = () => {
 
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-white/40 text-sm">
-            © {year} {t.cv.name}. All rights reserved.
+            © {year} {t.cv.name}. {t.misc.rights}
           </p>
           <p className="text-white/40 text-sm">
-            Built with React, TypeScript & Tailwind CSS
+            {t.footer.builtWith}
           </p>
         </div>
       </div>

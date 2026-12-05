@@ -1,6 +1,6 @@
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import type { Project } from '../data/projects';
-import { useLang } from '../context/LanguageContext';
+import { useTranslation } from '../hooks/useTranslation';
 import './ProjectCard.css';
 
 interface Props {
@@ -9,9 +9,10 @@ interface Props {
 }
 
 export default function ProjectCard({ project, onOpen }: Props) {
-  const { lang } = useLang();
+  const { t } = useTranslation();
+  const content = t.projects.content[project.title as keyof typeof t.projects.content];
   const isMobile = project.type === 'mobile';
-  const detailLabel = lang === 'id' ? 'Lihat detail' : 'View details';
+  const detailLabel = t.projectUI.details;
 
   return (
     <article className="project-card">
@@ -19,23 +20,23 @@ export default function ProjectCard({ project, onOpen }: Props) {
         className={`project-preview ${isMobile ? 'project-preview-mobile' : ''}`}
         style={{ backgroundColor: project.accent }}
         onClick={onOpen}
-        aria-label={`${detailLabel}: ${project.title}`}
+        aria-label={`${detailLabel}: ${content.title}`}
       >
-        <span className="project-type">{isMobile ? 'MOBILE APP' : 'WEBSITE'}</span>
-        <img src={project.imageSrc} alt={project.title} loading="lazy" decoding="async" />
+        <span className="project-type">{isMobile ? t.projectUI.mobileApp : t.projectUI.website}</span>
+        <img src={project.imageSrc} alt={content.title} loading="lazy" decoding="async" />
       </button>
       <div className="project-info">
-        <ul className="project-tags" aria-label={lang === 'id' ? 'Teknologi' : 'Technologies'}>
+        <ul className="project-tags" aria-label={t.projectUI.technologies}>
           {project.tech.map((tech, index) => (
             <li key={tech} style={index === 0 ? { backgroundColor: project.accent } : undefined}>{tech}</li>
           ))}
         </ul>
-        <h3>{project.title}</h3>
-        <p>{project.description}</p>
+        <h3>{content.title}</h3>
+        <p>{content.description}</p>
         <div className="project-actions">
           <button className="project-details" onClick={onOpen}>{detailLabel} <ArrowRight size={16} /></button>
           {project.liveUrl && (
-            <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="project-external" aria-label={`${lang === 'id' ? 'Buka' : 'Open'} ${project.title}`}><ArrowUpRight size={20} /></a>
+            <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="project-external" aria-label={`${t.projectUI.open} ${content.title}`}><ArrowUpRight size={20} /></a>
           )}
         </div>
       </div>

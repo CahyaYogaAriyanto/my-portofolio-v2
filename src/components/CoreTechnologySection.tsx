@@ -1,6 +1,5 @@
 import { useEffect, useRef } from 'react';
 import { SiTypescript, SiJavascript, SiReact, SiNextdotjs, SiNodedotjs, SiLaravel, SiTailwindcss, SiGit, SiGithub, SiFigma, SiFlutter, SiMysql, SiPostgresql, SiFirebase } from 'react-icons/si';
-import { useLang } from '../context/LanguageContext';
 import './CoreTechnologySection.css';
 
 const rows = [
@@ -25,7 +24,6 @@ const rows = [
 ];
 
 export default function CoreTechnologySection() {
-  const { lang } = useLang();
   const sectionRef = useRef<HTMLElement>(null);
 
   useEffect(() => {

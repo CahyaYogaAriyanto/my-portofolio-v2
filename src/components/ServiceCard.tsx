@@ -1,4 +1,5 @@
 import React from 'react';
+import { useTranslation } from '../hooks/useTranslation';
 
 interface ServiceCardProps {
   title: string[];
@@ -17,6 +18,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({
   imageSrc,
   iconSrc,
 }) => {
+  const { t } = useTranslation();
   return (
     <div
       className={`flex shrink-0 items-center ${bgColor} p-[50px] rounded-[45px] border border-solid border-[#191A23]`}
@@ -35,7 +37,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({
         </div>
         <div className="flex items-center gap-[15px]">
           <img src={iconSrc} className="w-[41px] h-[41px] object-fill" alt="Icon" />
-          <span className={`${textColor} text-xl`}>Learn more</span>
+          <span className={`${textColor} text-xl`}>{t.common.learnMore}</span>
         </div>
       </div>
       <img

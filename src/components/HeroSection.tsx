@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import myPhoto from '../assets/logo-hero.png';
-import { useLang } from '../context/LanguageContext';
+import { useTranslation } from '../hooks/useTranslation';
 
 interface Particle {
   id: number;
@@ -15,7 +15,7 @@ interface Particle {
 
 const HeroSection = () => {
   const sectionRef = useRef<HTMLElement>(null);
-  const { t } = useLang();
+  const { t } = useTranslation();
   const [particles, setParticles] = useState<Particle[]>([]);
   const [isShaking, setIsShaking] = useState(false);
 

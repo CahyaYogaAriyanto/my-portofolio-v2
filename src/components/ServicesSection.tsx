@@ -2,7 +2,7 @@ import React from 'react';
 import SectionTitle from './SectionTitle';
 import ServiceCard from './ServiceCard';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
-import { useLang } from '../context/LanguageContext';
+import { useTranslation } from '../hooks/useTranslation';
 
 const STATIC_SERVICE_CONFIG = [
   { titleBgColor: 'bg-[#B9FF66]', bgColor: 'bg-[#F3F3F3]', textColor: 'text-black', imageSrc: 'https://storage.googleapis.com/tagjs-prod.appspot.com/v1/uZu43J2mik/875ls1i9_expires_30_days.png', iconSrc: 'https://storage.googleapis.com/tagjs-prod.appspot.com/v1/uZu43J2mik/ga3erwvf_expires_30_days.png' },
@@ -15,7 +15,7 @@ const STATIC_SERVICE_CONFIG = [
 
 const ServicesSection: React.FC = () => {
   const { ref, isVisible } = useScrollAnimation();
-  const { t } = useLang();
+  const { t } = useTranslation();
 
   const services = STATIC_SERVICE_CONFIG.map((cfg, i) => ({
     ...cfg,

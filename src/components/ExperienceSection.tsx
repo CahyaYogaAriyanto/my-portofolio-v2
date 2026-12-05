@@ -2,14 +2,14 @@ import { useEffect, useState } from 'react';
 import SectionTitle from './SectionTitle';
 import ExperienceCard from './ExperienceCard';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
-import { useLang } from '../context/LanguageContext';
+import { useTranslation } from '../hooks/useTranslation';
 import { useExperienceStack } from '../hooks/useExperienceStack';
 import './ExperienceSection.css';
 
 export default function ExperienceSection() {
   const [expandedIndex, setExpandedIndex] = useState<number | null>(0);
   const { ref, isVisible } = useScrollAnimation();
-  const { t } = useLang();
+  const { t } = useTranslation();
   const { trackRef, activeIndex } = useExperienceStack(t.experience.items.length);
 
   useEffect(() => setExpandedIndex(activeIndex), [activeIndex]);

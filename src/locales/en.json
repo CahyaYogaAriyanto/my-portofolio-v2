@@ -1,0 +1,486 @@
+{
+  "nav": {
+    "home": "Home",
+    "skills": "Skills",
+    "resume": "Resume",
+    "contact": "Contact",
+    "switchLang": "ID",
+    "projects": "Projects",
+    "quickNavigation": "Quick navigation",
+    "switchLanguage": "Switch language"
+  },
+  "hero": {
+    "name": "Cahya Yoga Ariyanto",
+    "title": "Frontend Developer",
+    "bio": "Hi, I'm Yoga. I build web interfaces that feel easy to use and work well on any screen. Most days, you'll find me working with React, Next.js, and Vue.js.",
+    "viewWork": "View Work"
+  },
+  "services": {
+    "sectionTitle": "Services",
+    "sectionDesc": "A few ways I can help with your next project.",
+    "items": [
+      {
+        "title": [
+          "Frontend",
+          "Development"
+        ]
+      },
+      {
+        "title": [
+          "AI",
+          "Integration"
+        ]
+      },
+      {
+        "title": [
+          "UI/UX",
+          "Design"
+        ]
+      },
+      {
+        "title": [
+          "Performance",
+          "Optimization"
+        ]
+      },
+      {
+        "title": [
+          "Content",
+          "Creation"
+        ]
+      },
+      {
+        "title": [
+          "Analytics and",
+          "Tracking"
+        ]
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Got an idea or a project?",
+    "body": "I'd love to hear about it. I'm open to working together, freelance projects, or just a chat about the web.",
+    "button": "Let's Talk"
+  },
+  "github": {
+    "sectionTitle": "GitHub Contributions",
+    "sectionDesc": "A look at what I've been working on over on GitHub."
+  },
+  "experience": {
+    "sectionTitle": "Work Experience",
+    "sectionDesc": "Where I've worked, what I've learned, and the apps I've helped build.",
+    "responsibilitiesLabel": "Responsibilities:",
+    "collapseLabel": "Collapse",
+    "expandLabel": "Expand",
+    "items": [
+      {
+        "number": "Present",
+        "title": "Frontend Web Developer",
+        "company": "PT Seller Pintar Digital Asia",
+        "location": "Sleman, Yogyakarta",
+        "period": "September 2025 – Present",
+        "responsibilities": [
+          "Maintain and develop four internal company systems using Next.js and React.js, including bug fixes, interface optimization, and functionality improvements.",
+          "Identify, analyze, and troubleshoot system issues based on user needs to ensure applications run properly.",
+          "Develop new features, from understanding requirements and translating UI/UX designs into responsive interface components to implementing functionality.",
+          "Develop and maintain reusable components while ensuring interface consistency, code quality, and system maintainability.",
+          "Collaborate with related teams on development, testing, and feature improvements to support company operations."
+        ]
+      },
+      {
+        "number": "Present",
+        "title": "Frontend Web Freelance",
+        "company": "PT Javas Teknologi Integrator",
+        "location": "Sleman, Yogyakarta",
+        "period": "October 2026 – Present",
+        "responsibilities": [
+          "Develop web application frontends from scratch using Vue.js, from project setup and application structure to user interface implementation.",
+          "Translate UI/UX designs into responsive, interactive web interfaces that meet system requirements and specifications.",
+          "Integrate REST APIs provided by the backend team to connect application interfaces with server-side services and data processing.",
+          "Debug, identify issues, and fix bugs to ensure application functionality and stability meet requirements.",
+          "Communicate and coordinate with clients to gather feedback, adjust feature implementations, and refine applications based on agreed requirements."
+        ]
+      },
+      {
+        "number": "11 months",
+        "title": "Frontend Web Developer",
+        "company": "PT Gama Integra Informatika",
+        "location": "Sleman, Yogyakarta",
+        "period": "October 2025 – August 2026",
+        "responsibilities": [
+          "Developed responsive, interactive web interfaces using React.js and TypeScript, translating UI/UX designs into user-friendly features that meet user needs.",
+          "Integrated REST APIs with backend for data management, authentication, and implementation of various business features.",
+          "Prepared technical documentation regarding component structure, API usage, and system development flow to facilitate maintenance and further development.",
+          "Performed debugging, bug fixes, and application performance optimization to improve system stability and user experience."
+        ]
+      },
+      {
+        "number": "5 months",
+        "title": "Frontend Web Developer Intern",
+        "company": "PT G Media",
+        "location": "Sleman, Yogyakarta",
+        "period": "June 2025 – October 2025",
+        "responsibilities": [
+          "Implemented UI/UX designs as web application interfaces using Vue.js, ensuring accurate layouts, visual elements, and user interactions.",
+          "Developed and maintained Vue.js interface components to support application functionality and maintain consistency across pages.",
+          "Prepared technical documentation related to component structure, feature implementation, and development flow to facilitate maintenance and further development."
+        ]
+      },
+      {
+        "number": "1 year",
+        "title": "Teaching Assistant",
+        "company": "Universitas Teknologi Yogyakarta",
+        "location": "Sleman, Yogyakarta",
+        "period": "February 2024 – February 2025",
+        "roles": [
+          {
+            "name": "Information Technology Applications",
+            "responsibilities": [
+              "Assisted lecturers in conducting practicum sessions and substituted for lecturers during the learning process.",
+              "Guided students in using applications and implementing information technology in practicum case studies.",
+              "Conducted assignment assessments, evaluated practicum results, and provided feedback to students.",
+              "Managed class administration, including recording student attendance.",
+              "Prepared learning recap documents, practicum materials, and evaluation results."
+            ]
+          },
+          {
+            "name": "Coding and Machine Learning",
+            "responsibilities": [
+              "Accompanied the learning process in programming and basic Machine Learning practicum sessions.",
+              "Guided students in the coding, debugging, and Machine Learning algorithm implementation process.",
+              "Substituted for lecturers in practicum sessions and provided guidance on learning assignments.",
+              "Conducted assignment assessments and provided feedback on students' work results.",
+              "Prepared documentation and practicum result recaps as learning evaluation materials."
+            ]
+          },
+          {
+            "name": "Database",
+            "responsibilities": [
+              "Assisted lecturers in conducting practicum sessions for database design and management.",
+              "Guided students in using SQL, creating queries, and implementing database systems.",
+              "Substituted for lecturers in practicum class assistance when needed.",
+              "Conducted assignment assessments, checked practicum results, and evaluated student learning.",
+              "Managed class administration, including recording attendance and preparing learning recaps."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "sectionTitle": "Projects",
+    "sectionDesc": "Some web and mobile projects I've worked on. Take a look around.",
+    "filterAll": "All",
+    "filterWebsite": "Website",
+    "filterMobile": "Mobile",
+    "items": [
+      {
+        "title": "Pig Friends",
+        "description": "Community & information website about guinea pig care. Features guides, gallery, and interactive discussion forum."
+      },
+      {
+        "title": "Plagbleg",
+        "description": "Plagiarism detection & reporting platform with a clean and intuitive interface."
+      },
+      {
+        "title": "Trilokas",
+        "description": "Location-based mobile app for exploring culture & tourist destinations with an immersive visual experience."
+      },
+      {
+        "title": "Picture",
+        "description": "Photo sharing and exploration web app with a modern gallery layout and fast search."
+      },
+      {
+        "title": "Sayur Mart",
+        "description": "Fresh vegetables and fruits e-commerce platform with an easy-to-use online ordering system."
+      },
+      {
+        "title": "PMB SMA",
+        "description": "Mobile app for high school new student admission with an efficient and accessible digital registration flow."
+      }
+    ],
+    "content": {
+      "Pig Friends": {
+        "title": "Pig Friends",
+        "description": "An expert system website for diagnosing pig diseases, featuring guides, a gallery, and interactive discussions with experts."
+      },
+      "Plagbleg": {
+        "title": "Plagbleg",
+        "description": "A text plagiarism detection and reporting platform with a clean, intuitive interface."
+      },
+      "BeeCook": {
+        "title": "BeeCook",
+        "description": "A recipe and online cooking class platform featuring a chef community and interactive video tutorials."
+      },
+      "Trihanggo": {
+        "title": "Trihanggo",
+        "description": "A village information system for Trihanggo, providing administrative services and public information."
+      },
+      "Klinik Hewan Dashboard": {
+        "title": "Klinik Hewan Dashboard",
+        "description": "A veterinary clinic management dashboard with administration, medical records, and appointment scheduling."
+      },
+      "Klinik Kecantikan Dashboard": {
+        "title": "Klinik Kecantikan Dashboard",
+        "description": "A beauty clinic management platform with booking, customer management, and treatment reports."
+      },
+      "Triloka": {
+        "title": "Triloka",
+        "description": "A mobile mood detection app that automatically plays music matching the user’s mood."
+      },
+      "Kenzy Toys": {
+        "title": "Kenzy Toys",
+        "description": "A toy store management app with inventory, sales, and real-time stock reports."
+      },
+      "Klinik Gigi": {
+        "title": "Klinik Gigi",
+        "description": "A dental clinic management app with patient reservations, medical records, and appointment reminders."
+      },
+      "Deteksi Angka": {
+        "title": "Deteksi Angka",
+        "description": "A digit recognition website using KNN."
+      },
+      "Sayur Mart": {
+        "title": "Sayur Mart",
+        "description": "A fresh vegetable e-commerce platform with an easy-to-use online ordering system."
+      },
+      "PMB SMA": {
+        "title": "PMB SMA",
+        "description": "A high school admissions app with an efficient, accessible digital registration process."
+      }
+    }
+  },
+  "cv": {
+    "pageTitle": "Resume",
+    "downloadBtn": "Download PDF",
+    "printBtn": "Print",
+    "backBtn": "Back to Portfolio",
+    "generatingPdf": "Generating PDF…",
+    "name": "Cahya Yoga Ariyanto",
+    "role": "Frontend Developer",
+    "email": "cahyayogaariyanto@email.com",
+    "phone": "+62 812-3456-7890",
+    "location": "Yogyakarta, Indonesia",
+    "github": "github.com/CahyaYogaAriyanto",
+    "linkedin": "linkedin.com/in/cahyayoga",
+    "sections": {
+      "summary": "Professional Summary",
+      "skills": "Technical Skills",
+      "experience": "Work Experience",
+      "education": "Education",
+      "projects": "Projects",
+      "certifications": "Certifications",
+      "languages": "Languages",
+      "contact": "Contact Information"
+    },
+    "educationDesc": "The academic journey that shaped the foundation of my knowledge and skills",
+    "summary": "I'm a frontend developer working with React, TypeScript, Next.js, and Vue.js. I turn designs into interfaces, connect REST APIs, and maintain apps so they stay easy to use.",
+    "skills": {
+      "frontend": {
+        "label": "Frontend",
+        "items": "React, TypeScript, Next.js, Redux, HTML5, JavaScript"
+      },
+      "styling": {
+        "label": "Styling",
+        "items": "Tailwind CSS, CSS3, Sass, Bootstrap, MUI, Framer Motion"
+      },
+      "backend": {
+        "label": "Backend",
+        "items": "Node.js, Express, Django, Laravel"
+      },
+      "database": {
+        "label": "Database",
+        "items": "MySQL, PostgreSQL, MongoDB, Firebase"
+      },
+      "mobile": {
+        "label": "Mobile",
+        "items": "Flutter, Dart, React Native, Expo"
+      },
+      "tools": {
+        "label": "Tools & DevOps",
+        "items": "Git, GitHub, Docker, Vercel, AWS, Figma"
+      }
+    },
+    "education": [
+      {
+        "degree": "Bachelor of Informatics Engineering",
+        "institution": "Universitas Teknologi Yogyakarta",
+        "period": "2022 – 2026",
+        "gpa": "GPA: 3.78 / 4.00"
+      },
+      {
+        "degree": "Vocational High School",
+        "institution": "SMK Ma’arif NU Doro",
+        "period": "2019 – 2022"
+      },
+      {
+        "degree": "Junior High School",
+        "institution": "SMP Negeri 1 Petungkriyono",
+        "period": "2016 – 2019"
+      },
+      {
+        "degree": "Elementary School",
+        "institution": "SD Negeri 01 Yosorejo",
+        "period": "2010 – 2016"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "React Developer Certification",
+        "issuer": "Meta",
+        "year": "2023"
+      },
+      {
+        "name": "AWS Cloud Practitioner",
+        "issuer": "Amazon Web Services",
+        "year": "2022"
+      },
+      {
+        "name": "Google UX Design Certificate",
+        "issuer": "Google",
+        "year": "2022"
+      }
+    ],
+    "languages": [
+      {
+        "lang": "Indonesian",
+        "level": "Native"
+      },
+      {
+        "lang": "English",
+        "level": "Professional"
+      }
+    ],
+    "present": "Present",
+    "backShort": "Back",
+    "pdfLabel": "PDF",
+    "loadError": "Failed to load PDF",
+    "loadErrorHint": "Please download the file to view the CV."
+  },
+  "skills": {
+    "sectionTitle": "My Skills",
+    "sectionDesc": "The tools I work with and the things I'm still learning along the way.",
+    "cards": {
+      "frontend": {
+        "title": "Front-End Development",
+        "description": "I turn designs into web pages that are easy to use on phones and desktops."
+      },
+      "languages": {
+        "title": "Programming Languages",
+        "description": "I use Python and PHP for scripts, backend work, and solving problems."
+      },
+      "design": {
+        "title": "Styling & Design",
+        "description": "I work on layouts, spacing, and the small details that make a page feel right."
+      },
+      "database": {
+        "title": "Database Management",
+        "description": "I organize app data and write queries to get what's needed."
+      },
+      "backend": {
+        "title": "Back-End Development",
+        "description": "I build APIs and server-side features that connect to the frontend."
+      },
+      "collaboration": {
+        "title": "Version Control & Collaboration",
+        "description": "I use Git to track changes and work on code with a team."
+      },
+      "computerScience": {
+        "title": "Core CS Concepts",
+        "description": "The basics I come back to when figuring out how a system should work."
+      },
+      "uiux": {
+        "title": "UI/UX Design",
+        "description": "I use Figma to plan screens and think through how people will use them."
+      },
+      "mobile": {
+        "title": "Mobile App Development",
+        "description": "I also build mobile apps with Flutter and React Native."
+      },
+      "personal": {
+        "title": "Personal Development",
+        "description": "Beyond coding, I'm learning to communicate better and manage my time."
+      }
+    },
+    "tags": {
+      "operatingSystems": "Operating Systems",
+      "networks": "Computer Networks",
+      "oop": "OOP",
+      "dsa": "DSA",
+      "systemDesign": "System Design",
+      "timeManagement": "Time Management",
+      "problemSolving": "Problem Solving",
+      "communication": "Communication",
+      "leadership": "Leadership"
+    }
+  },
+  "misc": {
+    "madeWith": "Designed & built by",
+    "rights": "All rights reserved."
+  },
+  "projectUI": {
+    "horizontalView": "Horizontal view",
+    "verticalView": "Vertical view",
+    "layout": "Project layout",
+    "detailsHeading": "PROJECT DETAILS",
+    "closeGallery": "Close gallery",
+    "previousImage": "Previous image",
+    "nextImage": "Next image",
+    "viewImage": "View image",
+    "projectType": "Project type",
+    "previousProject": "Previous project",
+    "nextProject": "Next project",
+    "view": "View",
+    "details": "View details",
+    "technologies": "Technologies",
+    "open": "Open",
+    "mobileApp": "MOBILE APP",
+    "website": "WEBSITE"
+  },
+  "common": {
+    "scrollToTop": "Scroll to top",
+    "learnMore": "Learn more"
+  },
+  "footer": {
+    "quickLinks": "Quick Links",
+    "builtWith": "Built with React, TypeScript & Tailwind CSS",
+    "email": "cahyayoga10@gmail.com",
+    "location": "Sleman, Indonesia"
+  },
+  "team": {
+    "sectionTitle": "Team",
+    "sectionDesc": "Meet the skilled and experienced team behind our successful digital marketing strategies",
+    "members": [
+      {
+        "name": "John Smith",
+        "position": "CEO and Founder",
+        "description": "10+ years of experience in digital marketing. Expertise in SEO, PPC, and content strategy"
+      },
+      {
+        "name": "Jane Doe",
+        "position": "Director of Operations",
+        "description": "7+ years of experience in project management and team leadership. Strong organizational and communication skills"
+      },
+      {
+        "name": "Michael Brown",
+        "position": "Senior SEO Specialist",
+        "description": "5+ years of experience in SEO and content creation. Proficient in keyword research and on-page optimization"
+      },
+      {
+        "name": "Emily Johnson",
+        "position": "PPC Manager",
+        "description": "3+ years of experience in paid search advertising. Skilled in campaign management and performance analysis"
+      },
+      {
+        "name": "Brian Williams",
+        "position": "Social Media Specialist",
+        "description": "4+ years of experience in social media marketing. Proficient in creating engaging content and managing social media platforms"
+      },
+      {
+        "name": "Sarah Kim",
+        "position": "Content Creator",
+        "description": "2+ years of experience in writing and editing. Skilled in creating compelling, SEO-optimized content for various industries"
+      }
+    ]
+  }
+}

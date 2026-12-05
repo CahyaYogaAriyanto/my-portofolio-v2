@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { projects, type Project } from '../data/projects';
-import { useLang } from '../context/LanguageContext';
+import { useTranslation } from '../hooks/useTranslation';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 import ProjectCard from './ProjectCard';
 import ProjectGallery from './ProjectGallery';
@@ -12,7 +12,7 @@ import './ProjectsSection.css';
 type Filter = 'all' | 'website' | 'mobile';
 
 export default function ProjectsSection() {
-  const { lang, t } = useLang();
+  const { t } = useTranslation();
   const { ref, isVisible } = useScrollAnimation();
   const trackRef = useRef<HTMLDivElement>(null);
   const [filter, setFilter] = useState<Filter>('all');
@@ -50,7 +50,7 @@ export default function ProjectsSection() {
     <section ref={ref} className={`projects-section scroll-animate ${isVisible ? 'visible' : ''}`}>
       <SectionTitle title={t.projects.sectionTitle} description={t.projects.sectionDesc} />
       <div className="project-toolbar">
-        <div className="project-filters" aria-label={lang === 'id' ? 'Jenis proyek' : 'Project type'}>
+        <div className="project-filters" aria-label={t.projectUI.projectType}>
           {filters.map(({ value, label }) => (
             <button key={value} aria-pressed={filter === value} onClick={() => {
               setFilter(value);
@@ -85,13 +85,13 @@ export default function ProjectsSection() {
         ))}
       </div>
       {horizontal && <div className="project-navigation">
-        <button className="project-arrow" disabled={activeIndex === 0} onClick={() => scrollToCard(activeIndex - 1)} aria-label={lang === 'id' ? 'Proyek sebelumnya' : 'Previous project'}><ArrowLeft size={20} /></button>
+        <button className="project-arrow" disabled={activeIndex === 0} onClick={() => scrollToCard(activeIndex - 1)} aria-label={t.projectUI.previousProject}><ArrowLeft size={20} /></button>
         <div className="project-dots">
           {filtered.map((project, index) => (
-            <button key={project.title} aria-label={`${lang === 'id' ? 'Lihat' : 'View'} ${project.title}`} aria-current={activeIndex === index ? 'true' : undefined} onClick={() => scrollToCard(index)} />
+            <button key={project.title} aria-label={`${t.projectUI.view} ${project.title}`} aria-current={activeIndex === index ? 'true' : undefined} onClick={() => scrollToCard(index)} />
           ))}
         </div>
-        <button className="project-arrow" disabled={activeIndex === filtered.length - 1} onClick={() => scrollToCard(activeIndex + 1)} aria-label={lang === 'id' ? 'Proyek berikutnya' : 'Next project'}><ArrowRight size={20} /></button>
+        <button className="project-arrow" disabled={activeIndex === filtered.length - 1} onClick={() => scrollToCard(activeIndex + 1)} aria-label={t.projectUI.nextProject}><ArrowRight size={20} /></button>
       </div>}
       {selectedProject && <ProjectGallery project={selectedProject} onClose={() => setSelectedProject(null)} />}
     </section>

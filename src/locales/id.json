@@ -1,0 +1,486 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "skills": "Keahlian",
+    "resume": "Resume",
+    "contact": "Kontak",
+    "switchLang": "EN",
+    "projects": "Proyek",
+    "quickNavigation": "Navigasi cepat",
+    "switchLanguage": "Ganti bahasa"
+  },
+  "hero": {
+    "name": "Cahya Yoga Ariyanto",
+    "title": "Frontend Developer",
+    "bio": "Halo, saya Yoga. Saya membuat tampilan web yang nyaman dipakai dan rapi di berbagai layar. Sehari-hari saya bekerja dengan React, Next.js, dan Vue.js.",
+    "viewWork": "Lihat Karya"
+  },
+  "services": {
+    "sectionTitle": "Layanan",
+    "sectionDesc": "Beberapa hal yang bisa saya bantu untuk proyek kamu.",
+    "items": [
+      {
+        "title": [
+          "Pengembangan",
+          "Frontend"
+        ]
+      },
+      {
+        "title": [
+          "Integrasi",
+          "AI"
+        ]
+      },
+      {
+        "title": [
+          "Desain",
+          "UI/UX"
+        ]
+      },
+      {
+        "title": [
+          "Optimasi",
+          "Performa"
+        ]
+      },
+      {
+        "title": [
+          "Pembuatan",
+          "Konten"
+        ]
+      },
+      {
+        "title": [
+          "Analitik &",
+          "Pelacakan"
+        ]
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Punya ide atau proyek?",
+    "body": "Boleh cerita dulu. Saya terbuka untuk kerja sama, proyek freelance, atau sekadar ngobrol soal web.",
+    "button": "Yuk, Ngobrol"
+  },
+  "github": {
+    "sectionTitle": "Kontribusi GitHub",
+    "sectionDesc": "Aktivitas coding saya di GitHub sepanjang tahun."
+  },
+  "experience": {
+    "sectionTitle": "Pengalaman Kerja",
+    "sectionDesc": "Tempat saya bekerja, belajar, dan ikut membangun aplikasi.",
+    "responsibilitiesLabel": "Tanggung Jawab:",
+    "collapseLabel": "Tutup",
+    "expandLabel": "Buka",
+    "items": [
+      {
+        "number": "Sekarang",
+        "title": "Frontend Web Developer",
+        "company": "PT Seller Pintar Digital Asia",
+        "location": "Sleman, Yogyakarta",
+        "period": "September 2025 – Sekarang",
+        "responsibilities": [
+          "Melakukan maintenance dan pengembangan terhadap 4 sistem internal perusahaan menggunakan Next.js dan React.js, termasuk perbaikan bug, optimalisasi tampilan, serta peningkatan fungsionalitas aplikasi.",
+          "Mengidentifikasi, menganalisis, dan menangani permasalahan sistem berdasarkan kebutuhan pengguna, serta melakukan troubleshooting untuk memastikan aplikasi berjalan dengan baik.",
+          "Mengembangkan fitur baru, mulai dari memahami kebutuhan, melakukan slicing desain UI/UX menjadi komponen antarmuka yang responsif, hingga implementasi fungsionalitasnya.",
+          "Mengembangkan dan memelihara reusable components serta memastikan konsistensi antarmuka, kualitas kode, dan kemudahan pemeliharaan sistem.",
+          "Berkolaborasi dengan tim terkait dalam pengembangan, pengujian, dan penyempurnaan fitur untuk mendukung kebutuhan operasional perusahaan."
+        ]
+      },
+      {
+        "number": "Sekarang",
+        "title": "Frontend Web Freelance",
+        "company": "PT Javas Teknologi Integrator",
+        "location": "Sleman, Yogyakarta",
+        "period": "Oktober 2026 – Sekarang",
+        "responsibilities": [
+          "Mengembangkan aplikasi web dari awal pada sisi frontend menggunakan Vue.js, mulai dari setup proyek, penyusunan struktur aplikasi, hingga implementasi antarmuka pengguna.",
+          "Mengimplementasikan desain UI/UX menjadi antarmuka web yang responsif dan interaktif sesuai kebutuhan serta spesifikasi sistem.",
+          "Mengintegrasikan REST API yang disediakan tim backend untuk menghubungkan antarmuka aplikasi dengan layanan dan pengolahan data pada sisi server.",
+          "Melakukan debugging, identifikasi masalah, dan perbaikan bug untuk memastikan fungsionalitas serta stabilitas aplikasi berjalan sesuai kebutuhan.",
+          "Berkomunikasi dan berkoordinasi dengan klien untuk menerima feedback, menyesuaikan implementasi fitur, serta menyempurnakan aplikasi berdasarkan kebutuhan yang disepakati."
+        ]
+      },
+      {
+        "number": "11 bulan",
+        "title": "Frontend Web Developer",
+        "company": "PT Gama Integra Informatika",
+        "location": "Sleman, Yogyakarta",
+        "period": "Oktober 2025 – Agustus 2026",
+        "responsibilities": [
+          "Mengembangkan antarmuka web responsif dan interaktif menggunakan React.js dan TypeScript sesuai desain UI/UX sehingga menjadi fitur yang mudah digunakan dan sesuai kebutuhan pengguna.",
+          "Melakukan integrasi REST API dengan backend untuk pengelolaan data, autentikasi, serta implementasi berbagai fitur bisnis.",
+          "Menyusun dokumentasi teknis mengenai struktur komponen, penggunaan API, serta alur pengembangan sistem untuk memudahkan maintenance dan pengembangan lanjutan.",
+          "Melakukan debugging, perbaikan bug, dan optimasi performa aplikasi untuk meningkatkan stabilitas sistem dan kelancaran pengalaman pengguna."
+        ]
+      },
+      {
+        "number": "5 bulan",
+        "title": "Frontend Web Developer Intern",
+        "company": "PT G Media",
+        "location": "Sleman, Yogyakarta",
+        "period": "Juni 2025 – Oktober 2025",
+        "responsibilities": [
+          "Mengimplementasikan desain UI/UX menjadi antarmuka aplikasi web menggunakan Vue.js dengan memperhatikan kesesuaian tata letak, elemen visual, dan interaksi pengguna.",
+          "Mengembangkan dan memelihara komponen antarmuka berbasis Vue.js untuk mendukung fungsionalitas aplikasi serta menjaga konsistensi tampilan antarhalaman.",
+          "Menyusun dokumentasi teknis terkait struktur komponen, implementasi fitur, serta alur pengembangan untuk memudahkan maintenance dan pengembangan lanjutan."
+        ]
+      },
+      {
+        "number": "1 tahun",
+        "title": "Asisten Dosen",
+        "company": "Universitas Teknologi Yogyakarta",
+        "location": "Sleman, Yogyakarta",
+        "period": "Februari 2024 – Februari 2025",
+        "roles": [
+          {
+            "name": "Aplikasi Teknologi Informasi",
+            "responsibilities": [
+              "Membantu dosen dalam pelaksanaan praktikum serta menggantikan peran dosen saat proses pembelajaran berlangsung.",
+              "Membimbing mahasiswa dalam penggunaan aplikasi dan implementasi teknologi informasi pada studi kasus praktikum.",
+              "Melakukan penilaian tugas, evaluasi hasil praktikum, serta memberikan umpan balik kepada mahasiswa.",
+              "Mengelola administrasi kelas, termasuk pencatatan kehadiran mahasiswa.",
+              "Menyusun dokumen rekap pembelajaran, materi praktikum, dan hasil evaluasi."
+            ]
+          },
+          {
+            "name": "Coding dan Machine Learning",
+            "responsibilities": [
+              "Mendampingi proses pembelajaran praktikum pemrograman dan dasar Machine Learning.",
+              "Membimbing mahasiswa dalam proses coding, debugging, serta implementasi algoritma Machine Learning.",
+              "Menggantikan dosen dalam sesi praktikum serta memberikan arahan terkait tugas pembelajaran.",
+              "Melakukan penilaian tugas dan memberikan feedback terhadap hasil pekerjaan mahasiswa.",
+              "Menyusun dokumentasi dan rekap hasil praktikum sebagai bahan evaluasi pembelajaran."
+            ]
+          },
+          {
+            "name": "Basis Data",
+            "responsibilities": [
+              "Membantu dosen dalam pelaksanaan praktikum perancangan dan pengelolaan basis data.",
+              "Membimbing mahasiswa dalam penggunaan SQL, pembuatan query, serta implementasi sistem basis data.",
+              "Menggantikan dosen dalam pendampingan kelas praktikum apabila diperlukan.",
+              "Melakukan penilaian tugas, pengecekan hasil praktikum, dan evaluasi pembelajaran mahasiswa.",
+              "Mengelola administrasi kelas, termasuk pencatatan absensi dan penyusunan rekap pembelajaran."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "sectionTitle": "Proyek",
+    "sectionDesc": "Beberapa proyek web dan mobile yang pernah saya kerjakan. Klik untuk lihat lebih dekat.",
+    "filterAll": "Semua",
+    "filterWebsite": "Website",
+    "filterMobile": "Mobile",
+    "items": [
+      {
+        "title": "Pig Friends",
+        "description": "Website komunitas & informasi seputar perawatan guinea pig. Menampilkan panduan, galeri, dan forum diskusi interaktif."
+      },
+      {
+        "title": "Plagbleg",
+        "description": "Platform deteksi & pelaporan plagiarisme teks dengan antarmuka bersih dan intuitif."
+      },
+      {
+        "title": "Trilokas",
+        "description": "Aplikasi mobile eksplorasi budaya & destinasi wisata berbasis lokasi dengan pengalaman visual imersif."
+      },
+      {
+        "title": "Picture",
+        "description": "Aplikasi web berbagi dan eksplorasi foto dengan tampilan galeri modern dan fitur pencarian cepat."
+      },
+      {
+        "title": "Sayur Mart",
+        "description": "Platform e-commerce sayur dan buah segar dengan sistem pemesanan online yang mudah digunakan."
+      },
+      {
+        "title": "PMB SMA",
+        "description": "Aplikasi mobile penerimaan murid baru SMA dengan alur pendaftaran digital yang efisien dan mudah diakses."
+      }
+    ],
+    "content": {
+      "Pig Friends": {
+        "title": "Pig Friends",
+        "description": "Website sistem pakar untuk diagnosa penyakit babi. Menampilkan panduan, galeri, dan forum diskusi interaktif dengan pakar."
+      },
+      "Plagbleg": {
+        "title": "Plagbleg",
+        "description": "Platform deteksi & pelaporan plagiarisme teks dengan antarmuka bersih dan intuitif."
+      },
+      "BeeCook": {
+        "title": "BeeCook",
+        "description": "Platform resep masakan dan kelas memasak online dengan fitur komunitas chef dan video tutorial interaktif."
+      },
+      "Trihanggo": {
+        "title": "Trihanggo",
+        "description": "Website sistem informasi desa Trihanggo untuk layanan administrasi dan informasi publik warga."
+      },
+      "Klinik Hewan Dashboard": {
+        "title": "Klinik Hewan Dashboard",
+        "description": "Sistem manajemen pelayanan klinik hewan berbasis web dengan fitur administrasi lengkap, rekam medis, dan jadwal appointment."
+      },
+      "Klinik Kecantikan Dashboard": {
+        "title": "Klinik Kecantikan Dashboard",
+        "description": "Platform manajemen pelayanan klinik kecantikan dengan sistem booking, manajemen pelanggan, dan laporan treatment."
+      },
+      "Triloka": {
+        "title": "Triloka",
+        "description": "Aplikasi mobile deteksi mood untuk auto play musik sesuai dengan kondisi mood"
+      },
+      "Kenzy Toys": {
+        "title": "Kenzy Toys",
+        "description": "Aplikasi mobile manajemen toko mainan dengan fitur inventori, penjualan, dan laporan stok real-time."
+      },
+      "Klinik Gigi": {
+        "title": "Klinik Gigi",
+        "description": "Aplikasi mobile manajemen pelayanan klinik gigi dengan sistem reservasi pasien, rekam medis, dan reminder appointment."
+      },
+      "Deteksi Angka": {
+        "title": "Deteksi Angka",
+        "description": "Website deteksi angka menggunakan KNN"
+      },
+      "Sayur Mart": {
+        "title": "Sayur Mart",
+        "description": "Platform e-commerce sayur segar dengan sistem pemesanan online yang mudah digunakan."
+      },
+      "PMB SMA": {
+        "title": "PMB SMA",
+        "description": "Aplikasi mobile penerimaan murid baru SMA dengan alur pendaftaran digital yang efisien dan mudah diakses."
+      }
+    }
+  },
+  "cv": {
+    "pageTitle": "Resume",
+    "downloadBtn": "Unduh PDF",
+    "printBtn": "Cetak",
+    "backBtn": "Kembali ke Portofolio",
+    "generatingPdf": "Membuat PDF…",
+    "name": "Cahya Yoga Ariyanto",
+    "role": "Frontend Developer",
+    "email": "cahyayogaariyanto@email.com",
+    "phone": "+62 812-3456-7890",
+    "location": "Yogyakarta, Indonesia",
+    "github": "github.com/CahyaYogaAriyanto",
+    "linkedin": "linkedin.com/in/cahyayoga",
+    "sections": {
+      "summary": "Ringkasan Profesional",
+      "skills": "Keahlian Teknis",
+      "experience": "Pengalaman Kerja",
+      "education": "Pendidikan",
+      "projects": "Proyek",
+      "certifications": "Sertifikasi",
+      "languages": "Bahasa",
+      "contact": "Informasi Kontak"
+    },
+    "educationDesc": "Perjalanan akademik yang membentuk fondasi pengetahuan dan keterampilan saya",
+    "summary": "Saya frontend developer yang bekerja dengan React, TypeScript, Next.js, dan Vue.js. Pekerjaan saya mencakup membuat tampilan dari desain, menghubungkan REST API, dan merawat aplikasi agar tetap nyaman digunakan.",
+    "skills": {
+      "frontend": {
+        "label": "Frontend",
+        "items": "React, TypeScript, Next.js, Redux, HTML5, JavaScript"
+      },
+      "styling": {
+        "label": "Styling",
+        "items": "Tailwind CSS, CSS3, Sass, Bootstrap, MUI, Framer Motion"
+      },
+      "backend": {
+        "label": "Backend",
+        "items": "Node.js, Express, Django, Laravel"
+      },
+      "database": {
+        "label": "Database",
+        "items": "MySQL, PostgreSQL, MongoDB, Firebase"
+      },
+      "mobile": {
+        "label": "Mobile",
+        "items": "Flutter, Dart, React Native, Expo"
+      },
+      "tools": {
+        "label": "Tools & DevOps",
+        "items": "Git, GitHub, Docker, Vercel, AWS, Figma"
+      }
+    },
+    "education": [
+      {
+        "degree": "Sarjana Informatika",
+        "institution": "Universitas Teknologi Yogyakarta ",
+        "period": "2022 – 2026",
+        "gpa": "IPK: 3.78 / 4.00"
+      },
+      {
+        "degree": "Sekolah Menengah Kejuruan",
+        "institution": "SMK Ma’arif NU Doro",
+        "period": "2019 – 2022"
+      },
+      {
+        "degree": "Sekolah Menengah Pertama",
+        "institution": "SMP Negeri 1 Petungkriyono",
+        "period": "2016 – 2019"
+      },
+      {
+        "degree": "Sekolah Dasar",
+        "institution": "SD Negeri 01 Yosorejo",
+        "period": "2010 – 2016"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Sertifikasi React Developer",
+        "issuer": "Meta",
+        "year": "2023"
+      },
+      {
+        "name": "AWS Cloud Practitioner",
+        "issuer": "Amazon Web Services",
+        "year": "2022"
+      },
+      {
+        "name": "Sertifikat Desain UX Google",
+        "issuer": "Google",
+        "year": "2022"
+      }
+    ],
+    "languages": [
+      {
+        "lang": "Bahasa Indonesia",
+        "level": "Bahasa Ibu"
+      },
+      {
+        "lang": "Inggris",
+        "level": "Profesional"
+      }
+    ],
+    "present": "Sekarang",
+    "backShort": "Kembali",
+    "pdfLabel": "PDF",
+    "loadError": "Gagal memuat PDF",
+    "loadErrorHint": "Silakan unduh file untuk melihat CV."
+  },
+  "skills": {
+    "sectionTitle": "Keahlian Saya",
+    "sectionDesc": "Teknologi dan alat yang saya pakai, juga hal-hal yang terus saya pelajari.",
+    "cards": {
+      "frontend": {
+        "title": "Pengembangan Frontend",
+        "description": "Saya mengubah desain jadi halaman web yang enak dipakai di HP maupun desktop."
+      },
+      "languages": {
+        "title": "Bahasa Pemrograman",
+        "description": "Saya memakai Python dan PHP untuk membuat script, mengerjakan backend, dan menyelesaikan masalah."
+      },
+      "design": {
+        "title": "Styling & Desain",
+        "description": "Saya merapikan layout, jarak, dan detail kecil supaya tampilan halaman terasa pas."
+      },
+      "database": {
+        "title": "Pengelolaan Basis Data",
+        "description": "Saya mengatur data aplikasi dan menulis query sesuai kebutuhan."
+      },
+      "backend": {
+        "title": "Pengembangan Backend",
+        "description": "Saya membuat API dan fitur di sisi server untuk dihubungkan ke frontend."
+      },
+      "collaboration": {
+        "title": "Kontrol Versi & Kolaborasi",
+        "description": "Saya memakai Git untuk mencatat perubahan kode dan bekerja bareng tim."
+      },
+      "computerScience": {
+        "title": "Konsep Dasar Ilmu Komputer",
+        "description": "Dasar-dasar yang saya pakai saat memahami dan merancang cara kerja sebuah sistem."
+      },
+      "uiux": {
+        "title": "Desain UI/UX",
+        "description": "Saya memakai Figma untuk menyusun tampilan dan memikirkan alur penggunaannya."
+      },
+      "mobile": {
+        "title": "Pengembangan Aplikasi Mobile",
+        "description": "Selain web, saya juga membuat aplikasi mobile dengan Flutter dan React Native."
+      },
+      "personal": {
+        "title": "Pengembangan Diri",
+        "description": "Di luar coding, saya terus belajar berkomunikasi dan mengatur waktu dengan lebih baik."
+      }
+    },
+    "tags": {
+      "operatingSystems": "Sistem Operasi",
+      "networks": "Jaringan Komputer",
+      "oop": "OOP",
+      "dsa": "DSA",
+      "systemDesign": "Desain Sistem",
+      "timeManagement": "Manajemen Waktu",
+      "problemSolving": "Pemecahan Masalah",
+      "communication": "Komunikasi",
+      "leadership": "Kepemimpinan"
+    }
+  },
+  "misc": {
+    "madeWith": "Dirancang & dibangun oleh",
+    "rights": "Semua hak dilindungi."
+  },
+  "projectUI": {
+    "horizontalView": "Tampilan horizontal",
+    "verticalView": "Tampilan vertikal",
+    "layout": "Tampilan proyek",
+    "detailsHeading": "DETAIL PROYEK",
+    "closeGallery": "Tutup galeri",
+    "previousImage": "Gambar sebelumnya",
+    "nextImage": "Gambar berikutnya",
+    "viewImage": "Lihat gambar",
+    "projectType": "Jenis proyek",
+    "previousProject": "Proyek sebelumnya",
+    "nextProject": "Proyek berikutnya",
+    "view": "Lihat",
+    "details": "Lihat detail",
+    "technologies": "Teknologi",
+    "open": "Buka",
+    "mobileApp": "APLIKASI MOBILE",
+    "website": "WEBSITE"
+  },
+  "common": {
+    "scrollToTop": "Kembali ke atas",
+    "learnMore": "Pelajari selengkapnya"
+  },
+  "footer": {
+    "quickLinks": "Tautan Cepat",
+    "builtWith": "Dibangun dengan React, TypeScript & Tailwind CSS",
+    "email": "cahyayoga10@gmail.com",
+    "location": "Sleman, Indonesia"
+  },
+  "team": {
+    "sectionTitle": "Tim",
+    "sectionDesc": "Kenali tim ahli dan berpengalaman di balik strategi pemasaran digital kami.",
+    "members": [
+      {
+        "name": "John Smith",
+        "position": "CEO dan Pendiri",
+        "description": "Berpengalaman lebih dari 10 tahun dalam pemasaran digital dengan keahlian SEO, PPC, dan strategi konten."
+      },
+      {
+        "name": "Jane Doe",
+        "position": "Direktur Operasional",
+        "description": "Berpengalaman lebih dari 7 tahun dalam manajemen proyek dan kepemimpinan tim, dengan kemampuan organisasi dan komunikasi yang kuat."
+      },
+      {
+        "name": "Michael Brown",
+        "position": "Spesialis SEO Senior",
+        "description": "Berpengalaman lebih dari 5 tahun dalam SEO dan pembuatan konten, menguasai riset kata kunci dan optimasi halaman."
+      },
+      {
+        "name": "Emily Johnson",
+        "position": "Manajer PPC",
+        "description": "Berpengalaman lebih dari 3 tahun dalam iklan pencarian berbayar, manajemen kampanye, dan analisis performa."
+      },
+      {
+        "name": "Brian Williams",
+        "position": "Spesialis Media Sosial",
+        "description": "Berpengalaman lebih dari 4 tahun dalam pemasaran media sosial, pembuatan konten menarik, dan pengelolaan platform media sosial."
+      },
+      {
+        "name": "Sarah Kim",
+        "position": "Kreator Konten",
+        "description": "Berpengalaman lebih dari 2 tahun dalam penulisan dan penyuntingan, dengan keahlian membuat konten SEO untuk berbagai industri."
+      }
+    ]
+  }
+}

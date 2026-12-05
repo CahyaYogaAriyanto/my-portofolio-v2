@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { ArrowLeft, ArrowRight, X } from 'lucide-react';
 import type { Project } from '../data/projects';
-import { useLang } from '../context/LanguageContext';
+import { useTranslation } from '../hooks/useTranslation';
 import './ProjectGallery.css';
 
 const detailImages = import.meta.glob<string>('../assets/project_detail/**/*.{png,jpg,jpeg}', {
@@ -15,7 +15,8 @@ interface Props {
 }
 
 export default function ProjectGallery({ project, onClose }: Props) {
-  const { lang } = useLang();
+  const { t } = useTranslation();
+  const content = t.projects.content[project.title as keyof typeof t.projects.content];
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [index, setIndex] = useState(0);
   const images = Object.entries(detailImages)
@@ -57,25 +58,25 @@ export default function ProjectGallery({ project, onClose }: Props) {
     >
       <header>
         <div className="project-gallery-heading">
-          <span className="project-gallery-label">{lang === 'id' ? 'DETAIL PROYEK' : 'PROJECT DETAILS'}</span>
-          <h2 id="gallery-title">{project.title}</h2>
+          <span className="project-gallery-label">{t.projectUI.detailsHeading}</span>
+          <h2 id="gallery-title">{content.title}</h2>
         </div>
         <div className="project-gallery-tools">
           <p className="project-gallery-counter" aria-live="polite">{String(index + 1).padStart(2, '0')} / {String(images.length).padStart(2, '0')}</p>
-          <button onClick={onClose} aria-label={lang === 'id' ? 'Tutup galeri' : 'Close gallery'}><X /></button>
+          <button onClick={onClose} aria-label={t.projectUI.closeGallery}><X /></button>
         </div>
       </header>
       <div className="project-gallery-image" data-single={images.length === 1}>
-        {images.length > 1 && <button onClick={() => navigate(-1)} aria-label={lang === 'id' ? 'Gambar sebelumnya' : 'Previous image'}><ArrowLeft /></button>}
+        {images.length > 1 && <button onClick={() => navigate(-1)} aria-label={t.projectUI.previousImage}><ArrowLeft /></button>}
         <figure className="project-gallery-canvas">
-          <img src={images[index]} alt={`${project.title} — ${index + 1}`} />
+          <img src={images[index]} alt={`${content.title} — ${index + 1}`} />
         </figure>
-        {images.length > 1 && <button onClick={() => navigate(1)} aria-label={lang === 'id' ? 'Gambar berikutnya' : 'Next image'}><ArrowRight /></button>}
+        {images.length > 1 && <button onClick={() => navigate(1)} aria-label={t.projectUI.nextImage}><ArrowRight /></button>}
       </div>
       {images.length > 1 && (
         <div className="project-gallery-thumbnails">
           {images.map((src, imageIndex) => (
-            <button key={src} aria-label={`${lang === 'id' ? 'Lihat gambar' : 'View image'} ${imageIndex + 1}`} aria-pressed={index === imageIndex} onClick={() => setIndex(imageIndex)}>
+            <button key={src} aria-label={`${t.projectUI.viewImage} ${imageIndex + 1}`} aria-pressed={index === imageIndex} onClick={() => setIndex(imageIndex)}>
               <img src={src} alt="" loading="lazy" />
             </button>
           ))}

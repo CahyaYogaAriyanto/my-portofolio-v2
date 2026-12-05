@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { ArrowUp } from 'lucide-react';
+import { useTranslation } from '../hooks/useTranslation';
 
 const ScrollToTop = () => {
+  const { t } = useTranslation();
   const [visible, setVisible] = useState(false);
   const location = useLocation();
 
@@ -38,7 +40,7 @@ const ScrollToTop = () => {
   return (
     <button
       onClick={scrollUp}
-      aria-label="Scroll to top"
+      aria-label={t.common.scrollToTop}
       className="
         fixed bottom-24 right-6 z-50
         w-11 h-11 rounded-full
