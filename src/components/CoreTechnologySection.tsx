@@ -57,11 +57,6 @@ export default function CoreTechnologySection() {
 
   return (
     <section ref={sectionRef} id="core-technology" className="core-technology" aria-labelledby="technology-title">
-      <div className="technology-heading">
-        <span className="technology-badge"><span /> TECH STACK</span>
-        <h2 id="technology-title">Core Technology Stack<span>.</span></h2>
-        <p>{lang === 'id' ? 'Teknologi utama yang saya gunakan untuk membangun produk digital.' : 'The technologies I use to build digital products.'}</p>
-      </div>
       <div className="technology-viewport">
         {rows.map((technologies, rowIndex) => (
           <div key={rowIndex} className={`technology-row technology-row-${rowIndex}`}>
